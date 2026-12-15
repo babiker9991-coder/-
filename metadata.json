@@ -1,0 +1,6 @@
+{
+  "name": "الحضري كير للخدمات الطبية",
+  "description": "شركة تقنية صحية توفر تطبيقاً ذكياً ومنظومة تشغيل سحابية متكاملة للمستشفيات والعيادات والمختبرات لإدارة المواعيد، الملف الطبي الإلكتروني، وتجربة المرضى.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
